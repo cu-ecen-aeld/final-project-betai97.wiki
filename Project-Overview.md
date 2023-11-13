@@ -1,6 +1,5 @@
-## Overview
+### Overview
 
-### Summary
 This project will extend our aesdchar driver to provide hardware-based visualization and control.
 
 The driver will display the state of the circular buffer on an array of LEDs. Each entry will have a green and red LED. Visualization will be as described below:
