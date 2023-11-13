@@ -61,4 +61,4 @@ N/A
 - Just me
 
 ## Schedule Page
-TBD
+[Sprints Schedule](https://github.com/users/betai97/projects/1/views/1?groupedBy%5BcolumnId%5D=64661701)
