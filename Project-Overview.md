@@ -24,7 +24,7 @@ Finally, a shell script will be written to automate the filling of our driver wi
 ### Block Diagram
 ![final_proj_aesd](https://github.com/cu-ecen-aeld/final-project-betai97/assets/22510384/9794ec2f-1534-492b-889d-3ae6cd6c2efe)
 
-## Target Build System
+### Target Build System
 Buildroot will be used as the build system in this project.
  
 ### Hardware Platform
