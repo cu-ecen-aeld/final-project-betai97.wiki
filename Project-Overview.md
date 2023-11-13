@@ -14,7 +14,7 @@ Additionally, a pushbutton will trigger a kernel interrupt handler which clears 
 Finally, a shell script will be written to automate the filling of our driver with different strings and perform a "light show."
 
 ### Goals/Motivation
-- Explore LDD3 chapter 10 in interrupt handling via pushbutton
+- Explore LDD3 chapter 10 in kernel interrupt handling via pushbutton
 - Provide a fun visualization of our aesdchar device driver
 - Explore interaction with hardware from within device drivers, and further explore the kernel's GPIO code
 - Build a custom Linux image and device driver for the Raspberry Pi via buildroot
