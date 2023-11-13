@@ -27,7 +27,7 @@ Finally, a shell script will be written to automate the filling of our driver wi
 ## Target Build System
 Buildroot will be used as the build system in this project.
  
-## Hardware Platform
+### Hardware Platform
 - 1x Raspberry Pi 3 Model B+
 - 10x Green LEDs
 - 10x Red LEDs
@@ -35,30 +35,30 @@ Buildroot will be used as the build system in this project.
 - 1x breadboard for circuit
 - 1x pushbutton
 
-## Open Source Projects Used
+### Open Source Projects Used
 - Buildroot: https://buildroot.org/
 - Linux kernel: https://github.com/torvalds/linux
 - As a reference, Embetronicx has good examples of device driver development with GPIO: https://github.com/Embetronicx/Tutorials/tree/master/Linux/Device_Driver/
 
-## Previously Discussed Content
+### Previously Discussed Content
 - char driver development
 - buildroot (on qemu)
 
-## New Content
+### New Content
 - Invoking hardware and GPIO from within kernel module
 - Using kernel interrupts to interact with our driver
 - buildroot (on hardware)
 - driver debug techniques on hardware
 
-## Shared Material
+### Shared Material
 N/A
 
-## Source Code Organization
+### Source Code Organization
 - Buildroot setup will be hosted on my final project repo: https://github.com/cu-ecen-aeld/final-project-betai97
 - char driver source will continue to be hosted on my assignments 3 & later repo: https://github.com/cu-ecen-aeld/assignments-3-and-later-betai97
  
-## Team Project Members
+### Team Project Members
 - Just me
 
-## Schedule Page
+### Schedule Page
 [Sprints Schedule](https://github.com/users/betai97/projects/1/views/1?groupedBy%5BcolumnId%5D=64661701)
