@@ -84,6 +84,8 @@ N/A
     - None of my LEDs were lighting up
     - Spent a while investigating my circuit. Thought maybe Rpi couldn't source enough power or i had a wiring issue
     - With prints and dmesg, diagnosed it to a basic logic issue
+- On IRQs - pay attention to rising/falling edge, level trigger type
+  - I spent a while trying to figure out why my interrupt wasn't being triggered. Had the wrong trigger type set
 - Know your hardware / board
   - For the longest time, my Rpi rainbow-screened. Had no clue why
   - Browsed around online for a long time, looking for potential culprits
