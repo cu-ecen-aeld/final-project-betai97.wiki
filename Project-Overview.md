@@ -62,3 +62,15 @@ N/A
 
 ### Schedule Page
 [Sprints Schedule](https://github.com/users/betai97/projects/1/views/1?groupedBy%5BcolumnId%5D=64661701)
+
+### Conclusion / Final Thoughts
+
+#### Results
+- Ended up reducing cbuf size. Made breadboarding less of a mess
+- Tags of code here
+    - Created tag for assignments 3 repo w/ driver code: https://github.com/cu-ecen-aeld/assignments-3-and-later-betai97/releases/tag/final-project-complete
+    - Created tag for final-project repo w/ buildroot code: https://github.com/cu-ecen-aeld/final-project-betai97/releases/tag/final-project-complete
+- Was able to operate driver as discussed in project overview, after a bunch of debugging effort
+
+#### Thoughts / Learnings
+- 
