@@ -75,21 +75,4 @@ N/A
 - Was able to operate driver as discussed in project overview, after a bunch of debugging effort
 
 #### Thoughts / Learnings
-- Developing for Sofware/Hardware at the same time is hard
-  - Hardware is hard
-    - My Rpi was rebooting when i hit my pushbutton
-    - I spent forever examining my code, looking for an invalid memory access
-    - Ended up being a basic wiring problem to my 4 pin pushbutton was wrong, I had a short
-  - Sofware / drivers are hard (though a little less than hw, since you have dmesg & friends)
-    - None of my LEDs were lighting up
-    - Spent a while investigating my circuit. Thought maybe Rpi couldn't source enough power or i had a wiring issue
-    - With prints and dmesg, diagnosed it to a basic logic issue
-- On IRQs - pay attention to rising/falling edge, level trigger type
-  - I spent a while trying to figure out why my interrupt wasn't being triggered. Had the wrong trigger type set
-- Know your hardware / board
-  - For the longest time, my Rpi rainbow-screened. Had no clue why
-  - Browsed around online for a long time, looking for potential culprits
-  - Tried different power source, unplugging all peripherals / gpio, different SD card
-  - Ultimately - issue turned out to be my Rpi is a B+, not a 3B+... basic/embarrassing mistake, but cost me some time
-- Be careful when flashing SD card
-  - I accidentally over-wrote a couple USB drives
+- Listed in the [Ben's Final Project Video page](https://github.com/cu-ecen-aeld/final-project-betai97/wiki/Ben's-Final-Project-Video)
